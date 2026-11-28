@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="./assets/banner.png" width="100%" alt="Banner Jesús Domínguez" />
+  <img src="./assets/banner_rojo.png" width="100%" alt="Banner Jesús Domínguez" />
 </div>
 
 <div align="center">
