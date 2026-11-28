@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1000" height="390" viewBox="0 0 1000 390"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Tecnologías y herramientas</title>
+  <desc id="desc">Cuatro tarjetas: Frontend, Backend, Bases de datos y Tools.</desc>
+
+  <rect width="1000" height="390" fill="#111214"/>
+
+  <defs>
+    <style>
+      .panel { fill:#18191c; stroke:#702727; stroke-width:1.5; }
+      .head { fill:#702727; }
+      .heading { fill:#fff; font-family:Arial,Helvetica,sans-serif;
+                 font-size:18px; font-weight:700; text-anchor:middle; }
+    </style>
+    <clipPath id="round1"><rect x="12" y="12" width="235" height="330" rx="16"/></clipPath>
+    <clipPath id="round2"><rect x="259" y="12" width="235" height="330" rx="16"/></clipPath>
+    <clipPath id="round3"><rect x="506" y="12" width="235" height="330" rx="16"/></clipPath>
+    <clipPath id="round4"><rect x="753" y="12" width="235" height="330" rx="16"/></clipPath>
+  </defs>
+
+  <!-- Frontend -->
+  <rect class="panel" x="12" y="12" width="235" height="330" rx="16"/>
+  <g clip-path="url(#round1)">
+    <path class="head" d="M12 28 Q12 12 28 12 H231 Q247 12 247 28 V68 H12Z"/>
+  </g>
+  <text class="heading" x="129.5" y="45">Frontend</text>
+  <image x="105.5" y="88" width="48" height="48" preserveAspectRatio="xMidYMid meet"
+         xlink:href="https://skillicons.dev/icons?i=js&amp;theme=dark"/>
+  <image x="105.5" y="148" width="48" height="48" preserveAspectRatio="xMidYMid meet"
+         xlink:href="https://skillicons.dev/icons?i=react&amp;theme=dark"/>
+  <image x="105.5" y="208" width="48" height="48" preserveAspectRatio="xMidYMid meet"
+         xlink:href="https://skillicons.dev/icons?i=html&amp;theme=dark"/>
+  <image x="105.5" y="268" width="48" height="48" preserveAspectRatio="xMidYMid meet"
+         xlink:href="https://skillicons.dev/icons?i=css&amp;theme=dark"/>
+
+  <!-- Backend -->
+  <rect class="panel" x="259" y="12" width="235" height="330" rx="16"/>
+  <g clip-path="url(#round2)">
+    <path class="head" d="M259 28 Q259 12 275 12 H478 Q494 12 494 28 V68 H259Z"/>
+  </g>
+  <text class="heading" x="376.5" y="45">Backend</text>
+  <image x="352.5" y="88" width="48" height="48" preserveAspectRatio="xMidYMid meet"
+         xlink:href="https://skillicons.dev/icons?i=nodejs&amp;theme=dark"/>
+  <image x="352.5" y="148" width="48" height="48" preserveAspectRatio="xMidYMid meet"
+         xlink:href="https://skillicons.dev/icons?i=express&amp;theme=dark"/>
+  <image x="352.5" y="208" width="48" height="48" preserveAspectRatio="xMidYMid meet"
+         xlink:href="https://skillicons.dev/icons?i=java&amp;theme=dark"/>
+  <image x="352.5" y="268" width="48" height="48" preserveAspectRatio="xMidYMid meet"
+         xlink:href="https://skillicons.dev/icons?i=php&amp;theme=dark"/>
+
+  <!-- Databases -->
+  <rect class="panel" x="506" y="12" width="235" height="330" rx="16"/>
+  <g clip-path="url(#round3)">
+    <path class="head" d="M506 28 Q506 12 522 12 H725 Q741 12 741 28 V68 H506Z"/>
+  </g>
+  <text class="heading" x="623.5" y="45">Bases de datos</text>
+  <image x="587.5" y="112" width="72" height="48" preserveAspectRatio="xMidYMid meet"
+         xlink:href="https://skillicons.dev/icons?i=supabase&amp;theme=dark"/>
+  <image x="599.5" y="184" width="48" height="48" preserveAspectRatio="xMidYMid meet"
+         xlink:href="https://skillicons.dev/icons?i=mysql&amp;theme=dark"/>
+  <image x="599.5" y="256" width="48" height="48" preserveAspectRatio="xMidYMid meet"
+         xlink:href="https://skillicons.dev/icons?i=mongodb&amp;theme=dark"/>
+
+  <!-- Tools -->
+  <rect class="panel" x="753" y="12" width="235" height="330" rx="16"/>
+  <g clip-path="url(#round4)">
+    <path class="head" d="M753 28 Q753 12 769 12 H972 Q988 12 988 28 V68 H753Z"/>
+  </g>
+  <text class="heading" x="870.5" y="45">Tools</text>
+  <image x="846.5" y="88" width="48" height="48" preserveAspectRatio="xMidYMid meet"
+         xlink:href="https://skillicons.dev/icons?i=git&amp;theme=dark"/>
+  <image x="846.5" y="148" width="48" height="48" preserveAspectRatio="xMidYMid meet"
+         xlink:href="https://skillicons.dev/icons?i=github&amp;theme=dark"/>
+  <image x="846.5" y="208" width="48" height="48" preserveAspectRatio="xMidYMid meet"
+         xlink:href="https://skillicons.dev/icons?i=vscode&amp;theme=dark"/>
+  <image x="846.5" y="268" width="48" height="48" preserveAspectRatio="xMidYMid meet"
+         xlink:href="https://skillicons.dev/icons?i=docker&amp;theme=dark"/>
+
+  <!-- Accent bars -->
+  <rect x="12" y="356" width="976" height="11" fill="#702727"/>
+  <rect x="12" y="372" width="976" height="10" fill="#702727"/>
+</svg>
