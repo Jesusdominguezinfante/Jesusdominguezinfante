@@ -18,22 +18,26 @@
   </a>
 </div>
 
-<br />
+<br /><br />
 
 <div align="left">
-  <img
-    src="https://readme-typing-svg.herokuapp.com?font=Story+Script&pause=1000&color=FF0000&center=false&width=435&lines=About+Me"
-    alt="About Me"
-  />
+  <img src="https://readme-typing-svg.demolab.com?font=Story+Script&size=32&pause=1000&color=B63936FF&width=435&lines=About+Me" alt="Typing SVG" />
 </div>
+
+<br /><br />
 
 <div align="center">
   <img src="./assets/Tabla.svg" width="100%" alt="About Me and Contact" />
 </div>
 
+<br /><br />
+
 <div align="left">
-  <img
-    src="https://readme-typing-svg.herokuapp.com?font=Story+Script&pause=1000&color=FF0000&center=false&width=435&lines=Tech+Stack"
-    alt="Tech Stack"
-  />
+  <img src="https://readme-typing-svg.demolab.com?font=Story+Script&size=32&pause=1000&color=B63936&width=435&lines=Tech+Stack" alt="Typing SVG" />
+</div>
+
+<br /><br />
+
+<div align="center">
+  <img src="./assets/tech-stack.svg" width="100%" alt="Mi stack tecnológico">
 </div>
