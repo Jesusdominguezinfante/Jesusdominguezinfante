@@ -2,6 +2,7 @@
   <h1>Hi there! I'm Jesús Domínguez Infante 👋</h1>
 </div>
 
+
 <div align="center">
   <img src="./assets/banner_rojo.png" width="100%" alt="Banner Jesús Domínguez" />
 </div>
